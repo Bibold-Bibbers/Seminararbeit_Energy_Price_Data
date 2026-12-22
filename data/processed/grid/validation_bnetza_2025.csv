@@ -1,0 +1,28 @@
+,label,unit,BNetzA 2025,"n-1, 120 % after outage (main)",flat 70 % (comparison),neighbours fixed at measured flows (comparison)
+up_market,Plants up (market),TWh,7.73,13.16,18.14,12.92
+up_grid_reserve,Grid reserve up,TWh,1.3,0.02,0.18,0.02
+up_incl_countertrading,"Up + reserve + countertrading, without distribution share",TWh,10.96,13.18,18.33,12.94
+up_gas,  up: gas (incl. reserve),TWh,4.14,6.37,9.64,6.31
+up_hard_coal,  up: hard coal (incl. reserve),TWh,3.14,4.04,4.26,4.23
+up_lignite,  up: lignite (incl. reserve),TWh,0.85,2.48,3.82,2.1
+down_conventional,Conventional plants down,TWh,6.17,3.23,6.25,3.49
+down_lignite,  down: lignite,TWh,1.4,0.84,2.15,1.02
+down_gas,  down: gas,TWh,0.98,1.03,2.12,1.15
+down_hard_coal,  down: hard coal,TWh,0.66,0.95,1.46,0.94
+down_renewables,Renewables curtailed,TWh,9.38,9.96,12.09,9.45
+down_renewables_transmission,  of which transmission congestion (BNetzA ~65 %),TWh,6.1,9.96,12.09,9.45
+down_wind_offshore,  wind offshore,TWh,3.35,5.45,6.7,5.24
+down_wind_onshore,  wind onshore,TWh,3.22,4.2,4.72,3.96
+down_solar,  solar,TWh,2.7,0.3,0.67,0.25
+countertrading,Countertrading (not modelled),TWh,5.21,,,
+price_up,Price up (TSO: calc. price 2026/27),€/MWh,181.3,100.25,109.68,99.82
+price_down,Saving down (TSO: calc. price 2026/27),€/MWh,83.31,72.09,78.04,72.33
+price_re_compensation,RE compensation per MWh curtailed,€/MWh,46.17,46.0,46.0,46.0
+cost_conventional_redispatch,Cost: conventional redispatch,m€,1176.0,1086.32,1502.72,1037.49
+cost_conventional_at_tso_prices_2526,  model volumes at TSO prices 2025/26,m€,1176.0,1835.98,2459.54,1790.08
+cost_conventional_at_tso_prices_2627,  model volumes at TSO prices 2026/27,m€,1176.0,2116.73,2769.33,2052.09
+cost_re_compensation,Cost: RE compensation,m€,433.0,458.0,556.24,434.79
+cost_grid_reserve_calloff,Cost: grid reserve call-off,m€,407.0,2.32,19.56,1.74
+cost_grid_reserve_fixed,Cost: grid reserve fixed (not modelled),m€,952.0,,,
+cost_countertrading,Cost: countertrading (not modelled),m€,102.0,,,
+bnetza_elements_found,BNetzA 2023 overload hours on elements found (n-1 models),share,,0.63,0.88,0.59
